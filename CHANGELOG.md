@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8 (2026-11-30)
+
+Regenerated from the same API.
+
 ## 1.0.7 (2026-11-30)
 
 Regenerated from the same API.
